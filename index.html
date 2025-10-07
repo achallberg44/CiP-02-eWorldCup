@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CiP 2 eWorldCup</title>
+  </head>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #e8f5e9);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      margin-top: 3em;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin-top: 15px;
+      margin-bottom: 5px;
+      font-weight: 600;
+      color: #555;
+    }
+
+    input[type="number"] {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: border-color 0.3s ease;
+      outline: none;
+    }
+
+    input[type="number"]:focus {
+      border-color: #4e9cff;
+      box-shadow: 0 0 5px rgba(78, 156, 255, 0.4);
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #4e9cff, #6ee7b7);
+      box-shadow: 0 4px 16px rgba(78, 156, 255, 0.3);
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: linear-gradient(90deg, #6ee7b7, #4e9cff);
+      transform: translateY(-2px);
+    }
+
+    #resultH2 {
+      margin-top: 30px;
+      color: #222;
+      font-size: 1.4rem;
+    }
+
+    #results {
+      margin-top: 1em;
+      padding: 10px;
+      background-color: #fafafa;
+      border-radius: 8px;
+      max-height: 300px;
+      overflow-y: auto;
+      box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.05);
+    }
+  </style>
+  <body>
+    <div class="card">
+      <div><h1>eWorldCup</h1></div>
+      <div>
+        <form action="" id="form">
+          <label for="userInput">Players/n:</label>
+          <input type="number" id="n" placeholder="Enter an even number" />
+          <br />
+          <label for="d">Rounds/d:</label>
+          <input type="number" id="d" placeholder="Enter number of rounds" />
+          <button type="submit" o>Round Robin</button>
+        </form>
+      </div>
+      <h2 id="resultH2"></h2>
+      <div id="results"></div>
+    </div>
+    <div class="card">
+      <div></div>
+      <div><h1>Max antal rundor</h1></div>
+      <div>
+        <form id="form1">
+          <label for="maxRounds">n:</label>
+          <input
+            type="number"
+            id="maxRounds"
+            placeholder="Enter an even number"
+          />
+          <br />
+          <button type="button" id="btnMaxRounds">Max antal rundor</button>
+        </form>
+      </div>
+      <div id="results2"></div>
+    </div>
+    <div class="card">
+      <div><h1>Återstående par</h1></div>
+      <div>
+        <form id="form1">
+          <label for="roundsLeft">n:</label>
+          <input
+            type="number"
+            id="roundsLeft"
+            placeholder="Enter an even number"
+          />
+          <br />
+          <label for="roundsLeftD">D:</label>
+          <input
+            type="number"
+            id="roundsLeftD"
+            placeholder="Enter an even number"
+          />
+          <button type="button" id="btnRoundsLeft">Återstående par</button>
+        </form>
+      </div>
+      <div id="results3"></div>
+    </div>
+    <div class="card">
+      <div><h1>Vem möter vald spelare</h1></div>
+      <div>
+        <form id="form1">
+          <label for="whoMeets">n:</label>
+          <input
+            type="number"
+            id="whoMeets"
+            placeholder="Enter an even number"
+          />
+          <br />
+          <label for="whoMeets">i:</label>
+          <input
+            type="number"
+            id="whoMeetsi"
+            placeholder="Enter an even number"
+          />
+          <br />
+          <label for="whoMeetsd">d:</label>
+          <input
+            type="number"
+            id="whoMeetsD"
+            placeholder="Enter an even number"
+          />
+          <button type="button" id="btnWhoMeets">Vem möter vem?</button>
+        </form>
+      </div>
+      <div id="results4"></div>
+    </div>
+  </body>
+  <script type="module" src="src/js/main.js"></script>
+</html>
